@@ -1,1 +1,2 @@
 [다이어그램](https://github.com/hhjin015/e-commerce/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+[요구사항 정의](https://github.com/hhjin015/e-commerce/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98)
