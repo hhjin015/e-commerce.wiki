@@ -6,7 +6,7 @@
 - [API 문서]()
 
 
-## 스프린트
+## 스프린트 플래닝
 <details>
 <summary>phase 1</summary>
 <div markdown="1">
