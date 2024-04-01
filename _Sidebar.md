@@ -7,6 +7,13 @@
 
 
 ## 주간 스프린트
+<details>
+<summary>phase 1</summary>
+<div markdown="1">
+[sprint1. 플래닝]()
+</div>
+</details>
+
 
 ## 주간 회고
 
