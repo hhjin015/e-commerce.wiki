@@ -10,15 +10,15 @@
 <details>
 <summary>phase 1</summary>
 <div markdown="1">
-[sprint1. 플래닝](www.example.com)
+[sprint1. 플래닝](https://github.com/hhjin015)
 </div>
 
 <div markdown="1">
-[sprint2. 플래닝](www.example.com)
+[sprint2. 플래닝](https://github.com/hhjin015)
 </div>
 
 <div markdown="1">
-[sprint3. 플래닝](www.example.com)
+[sprint3. 플래닝](https://github.com/hhjin015)
 </div>
 </details>
 
