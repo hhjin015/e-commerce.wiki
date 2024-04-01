@@ -6,7 +6,7 @@
 - [API 문서]()
 
 
-## 주간 스프린트
+## 스프린트
 <details>
 <summary>phase 1</summary>
 <div markdown="1">
@@ -51,6 +51,9 @@
 - [[sprint2. 플래닝 | Home]]
 </div>
 </details>
-## 주간 회고
+
+## 스프린트 회고
+
+
 
 ## 리팩토링
