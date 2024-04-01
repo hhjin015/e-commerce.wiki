@@ -13,7 +13,37 @@
 - [[sprint1. 플래닝 | Home]]
 </div>
 
+<div markdown="1">
+- [[sprint2. 플래닝 | Home]]
+</div>
+
+<div markdown="1">
+- [[sprint2. 플래닝 | Home]]
+</div>
+</details>
+
+<details>
+<summary>phase 2</summary>
 <div markdown="2">
+- [[sprint1. 플래닝 | Home]]
+</div>
+
+<div markdown="2">
+- [[sprint2. 플래닝 | Home]]
+</div>
+
+<div markdown="2">
+- [[sprint2. 플래닝 | Home]]
+</div>
+</details>
+
+<details>
+<summary>phase 3</summary>
+<div markdown="3">
+- [[sprint1. 플래닝 | Home]]
+</div>
+
+<div markdown="3">
 - [[sprint2. 플래닝 | Home]]
 </div>
 
@@ -21,8 +51,6 @@
 - [[sprint2. 플래닝 | Home]]
 </div>
 </details>
-
-
 ## 주간 회고
 
 ## 리팩토링
