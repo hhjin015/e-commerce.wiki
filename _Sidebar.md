@@ -10,15 +10,15 @@
 <details>
 <summary>phase 1</summary>
 <div markdown="1">
-[sprint1. 플래닝](https://github.com/hhjin015/e-commerce/wiki/%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [[sprint1. 플래닝 | Home]]
 </div>
 
 <div markdown="2">
-[sprint2. 플래닝](https://github.com/hhjin015)
+- [[sprint2. 플래닝 | Home]]
 </div>
 
 <div markdown="3">
-[sprint3. 플래닝](https://github.com/hhjin015)
+- [[sprint2. 플래닝 | Home]]
 </div>
 </details>
 
